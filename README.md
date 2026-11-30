@@ -206,10 +206,17 @@ each push redeploys the site.
   `og.png` (the image shown when a link is shared) the same way. Three optional variables complete it:
   `HASHQUIZ_SITE_URL` (your public URL, for the canonical link and the share image),
   `HASHQUIZ_LANG` (the language of your decks, e.g. `fr`) and `HASHQUIZ_INDEXABLE=true` (let search engines
-  index the player page, which they skip by default). The host page is never indexed. `HASHQUIZ_CATALOG=true`
-  also publishes a page per deck under `/quiz/` (description, tags, difficulty, no questions) that search engines
-  and AI assistants can read. This needs a `hashquiz`
-  release that includes [WhiteWoodTech/hashquiz#55](https://github.com/WhiteWoodTech/hashquiz/pull/55).
+  index the player page, which they skip by default). The host page is never indexed.
+
+- **Public quiz pages**: `HASHQUIZ_CATALOG=true` (from `hashquiz@1.0.0-beta.7`) also publishes plain HTML pages
+  that search engines and AI assistants read without JavaScript: `/quiz/` lists the decks, `/quiz/<slug>/` shows
+  one (description, tags, difficulty, links to host it or play it solo) and `/quiz/tag/<tag>/` groups them by tag.
+  No page shows a question or an answer. With `HASHQUIZ_SITE_URL` set, the build also writes a `sitemap.xml` and
+  declares it in `robots.txt`. Try it locally:
+
+  ```bash
+  HASHQUIZ_CATALOG=true bun run build   # then open dist/quiz/index.html
+  ```
 
 - **Every option** of the CLI and the build: the
   [`hashquiz` package docs](https://github.com/WhiteWoodTech/hashquiz/blob/develop/docs/PACKAGE.md).
