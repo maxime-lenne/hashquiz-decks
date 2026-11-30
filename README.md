@@ -202,7 +202,9 @@ each push redeploys the site.
   ```
 
 - **Search engines and link previews**: the build copies everything in `public/` to the site root, like
-  [`public/llms.txt`](public/llms.txt), a short summary that AI assistants read. Add a `sitemap.xml` or your own
+  [`public/llms.txt`](public/llms.txt), a short summary that AI assistants read (its quiz links point to the
+  public quiz pages below, so turn `HASHQUIZ_CATALOG` on with it; it never links the deck files, which hold the
+  answers). Add a `sitemap.xml` or your own
   `og.png` (the image shown when a link is shared) the same way. Three optional variables complete it:
   `HASHQUIZ_SITE_URL` (your public URL, for the canonical link and the share image),
   `HASHQUIZ_LANG` (the language of your decks, e.g. `fr`) and `HASHQUIZ_INDEXABLE=true` (let search engines
