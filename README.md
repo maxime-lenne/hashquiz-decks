@@ -30,6 +30,8 @@ decks/
     index.hashquiz.md  # 20 questions on the second day, playable solo
 public/
   llms.txt             # a summary for AI assistants, copied to the site root by the build
+  theme.css            # the look of the site: the maxime-lenne.fr charter
+  favicon.svg          # the icons of the site (with PNG copies for browsers and phones)
 package.json           # the hashquiz CLI and three scripts: check, dev, build
 vercel.json            # how Vercel builds and serves the site
 .env.example           # the Supabase settings used by the build
@@ -224,6 +226,14 @@ each push redeploys the site.
   ```bash
   HASHQUIZ_CATALOG=true bun run build   # then open dist/quiz/index.html
   ```
+
+- **Your own look**: `public/theme.css` restyles the whole site (host and players) without touching the
+  engine: `hashquiz build` and `hashquiz dev` link it after the app styles, so its `:root` block overrides
+  the HashQuiz `--hq-*` tokens (colors, fonts, corners, shadows, particles). This repository wears the
+  [maxime-lenne.fr](https://maxime-lenne.fr/) charter: slate surfaces, blue actions, the site's
+  blue-to-green gradient on the logo, Inter and Roboto Mono, rounded corners. Replace `favicon.svg` and
+  its PNG copies (`favicon-32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`) the same way.
+  Token list: the [design system](https://github.com/WhiteWoodTech/hashquiz/blob/develop/docs/DESIGN_SYSTEM.md#deck-repository-theme).
 
 - **Every option** of the CLI and the build: the
   [`hashquiz` package docs](https://github.com/WhiteWoodTech/hashquiz/blob/develop/docs/PACKAGE.md).
