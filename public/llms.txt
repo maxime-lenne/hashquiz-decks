@@ -24,3 +24,4 @@ questions et les réponses ne sont jamais publiées.
 - [web-annees-2000](/quiz/web-annees-2000/), [retrogaming](/quiz/retrogaming/), [culture-geek](/quiz/culture-geek/),
   [histoire-tech](/quiz/histoire-tech/), [open-space-tech](/quiz/open-space-tech/) : quiz grand public pour un afterwork
 - [tech-rocks-jour-1](/quiz/tech-rocks-jour-1/): première journée du Tech Rocks Summit 2026, jouable en solo
+- [tech-rocks-jour-2](/quiz/tech-rocks-jour-2/): deuxième journée du Tech Rocks Summit 2026, jouable en solo
