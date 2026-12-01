@@ -18,10 +18,10 @@ tags: [keynote, incertitude]
 
 ## Pour l'explorateur polaire de la keynote, quels sont les trois piliers pour avancer face à l'incertitude ?
 
-- [ ] Vitesse, courage et chance
 - [x] Sécurité, complémentarité et confiance
-- [ ] Préparation, budget et matériel
-- [ ] Leadership, discipline et solitude
+- [ ] Préparation, budget et matériel lourd
+- [ ] Vitesse, courage et goût du risque
+- [ ] Leadership, discipline et autonomie
 
 > La keynote d'ouverture repose sur **sécurité** (physique et psychologique), **complémentarité** (des profils
 > différents, y compris un « grincheux ») et **confiance** (en soi et mutuelle). Ce n'est pas la certitude qui fait
@@ -36,10 +36,10 @@ tags: [keynote, incertitude]
 
 ## Enfant, face à la peur, quelle émotion l'explorateur a-t-il choisi de cultiver à la place ?
 
-- [ ] L'indifférence
-- [ ] La colère
-- [x] L'appréhension
+- [ ] L'insouciance
+- [ ] La témérité
 - [ ] L'excitation
+- [x] L'appréhension
 
 > La peur paralyse, l'**appréhension** rend vigilant et concentré. Il a fait ce choix après une mauvaise note à
 > l'école, et l'a gardé jusque sous la banquise.
@@ -53,10 +53,10 @@ tags: [keynote, risque]
 
 ## Coincés dans la glace en kayak au Groenland, quel piège l'explorateur et son coéquipier ont-ils identifié ?
 
-- [ ] Un matériel trop lourd
-- [x] Le danger progressif : quand tout va bien, on perd en vigilance
-- [ ] Une mauvaise carte des fjords
-- [ ] Un désaccord sur l'itinéraire
+- [ ] Un matériel trop lourd pour naviguer dans les fjords
+- [ ] Une carte périmée qui ignorait la glace des fjords
+- [x] Le danger progressif : tout va bien, on baisse la garde
+- [ ] Un désaccord entre coéquipiers sur l'itinéraire à suivre
 
 > Tout allait bien, alors ils se sont engagés dans les fjords sans vigilance, jusqu'à se retrouver bloqués à 100 m de
 > la côte. La leçon : **se méfier quand tout va bien**, car le risque progressif endort l'attention.
@@ -70,10 +70,10 @@ tags: [keynote, equipe]
 
 ## Pourquoi les stages de sélection des expéditions durent-ils plus de 15 jours ?
 
-- [ ] Pour apprendre à plonger sous la glace
-- [ ] Pour perdre du poids avant le départ
-- [x] Parce que l'humain met 10 à 15 jours à s'habituer à un nouvel environnement
-- [ ] Parce que c'est la durée minimale d'une assurance polaire
+- [ ] Il faut ce temps pour apprendre la plongée sous glace
+- [x] Il faut 10 à 15 jours pour s'habituer à un nouveau milieu
+- [ ] Il faut ce temps pour perdre du poids avant le départ
+- [ ] C'est la durée minimale exigée par l'assurance polaire
 
 > On ne voit vraiment quelqu'un qu'une fois l'effet de nouveauté passé, soit **10 à 15 jours**. Ces stages, par exemple
 > en Finlande, testent surtout la patience et la persévérance (on laisse quelqu'un attendre sous une tente pour
@@ -88,10 +88,10 @@ tags: [legacy, architecture]
 
 ## Dans le talk sur le legacy, que désigne un « big ball of mud » ?
 
-- [ ] Un monolithe bien découpé en couches
-- [x] Un système si emmêlé qu'on ne peut extraire aucune classe de ses cycles de dépendances
-- [ ] Une base de données sans index
-- [ ] Un microservice devenu trop gros
+- [ ] Un monolithe découpé proprement en couches techniques
+- [ ] Une base de données sans index ni clés étrangères
+- [ ] Un microservice devenu trop gros pour une seule équipe
+- [x] Un système si emmêlé qu'aucune classe n'en sort seule
 
 > Exemple montré : 463 classes en 10 composants, avec tant de dépendances que le centre du graphe est presque noir.
 > Résultat : chaque fonctionnalité coûte plus cher que la précédente et personne n'ose toucher au cœur du système.
@@ -105,9 +105,9 @@ tags: [legacy, architecture]
 
 ## Pour transformer un legacy, dans quel ordre faut-il appliquer les trois étapes ?
 
+- [x] Stabiliser, renforcer le domaine, découper
 - [ ] Découper, stabiliser, renforcer le domaine
 - [ ] Renforcer le domaine, découper, stabiliser
-- [x] Stabiliser, renforcer le domaine, découper
 - [ ] Découper, renforcer le domaine, stabiliser
 
 > **Stabiliser** (build et déploiement automatisés, frameworks à jour, tests) coûte peu et rapporte vite. **Renforcer
@@ -141,10 +141,10 @@ tags: [legacy, ddd]
 
 ## Pour trouver les frontières des bounded contexts du terminal à conteneurs de Hambourg, quelle heuristique a été utilisée ?
 
-- [x] Les frontières se trouvent là où le travail change de main
 - [ ] Un contexte par table de la base de données
-- [ ] Un contexte par équipe de développement
-- [ ] Les frontières suivent les dossiers du code existant
+- [x] Là où le travail change de main entre les acteurs
+- [ ] Un contexte par équipe de développement existante
+- [ ] Les dossiers et les paquets du code existant
 
 > L'atelier se fait avec les experts métier, **sans regarder le logiciel existant**, en Domain Storytelling. Quatre
 > contextes en sont sortis : livraison par camion, opérations de yard, storage planning et chargement du navire.
@@ -158,10 +158,10 @@ tags: [voix, agents]
 
 ## Quelle latence vise un agent vocal speech-to-speech pour se rapprocher d'une conversation humaine ?
 
-- [ ] 3 à 5 secondes
-- [ ] 1,5 à 2 secondes
-- [x] 300 à 600 millisecondes
-- [ ] Moins de 10 millisecondes
+- [x] 300 à 600 ms
+- [ ] 1 500 à 2 000 ms
+- [ ] 3 000 à 5 000 ms
+- [ ] 10 à 50 ms
 
 > Les vieux serveurs vocaux à touches répondaient en 3 à 5 secondes. Le speech-to-speech tombe à **300 à 600 ms**,
 > mais il coûte 2 à 3 fois plus cher qu'une cascade (reconnaissance vocale, LLM, synthèse) et reste difficile à
@@ -176,10 +176,10 @@ tags: [voix, video]
 
 ## Combien de vidéos personnalisées du Père Noël de Bouygues Telecom ont été générées l'an dernier ?
 
-- [ ] 12 000
-- [ ] 120 000
-- [x] 1,2 million
-- [ ] 12 millions
+- [ ] 12 000 vidéos
+- [ ] 120 000 vidéos
+- [ ] 12 millions de vidéos
+- [x] 1,2 million de vidéos
 
 > **1,2 million** de vidéos. La campagne tourne depuis 7 ans, et la modération en temps réel y est cruciale : vulgarité
 > au lancement, puis sujets géopolitiques, puis élection présidentielle.
@@ -193,10 +193,10 @@ tags: [service-public, ia]
 
 ## À la Région Île-de-France, comment ont été traités les agents qui appelaient déjà des API de modèles externes ?
 
-- [ ] Leurs accès ont été coupés
-- [ ] Ils ont reçu un rappel à l'ordre de la DSI
-- [x] Ils ont été institués « Data AI Builders », rattachés à un harnais qui sécurise leurs pratiques
-- [ ] Ils ont été recrutés dans une équipe de développeurs internes
+- [ ] Leurs accès aux API ont été coupés par la DSI
+- [ ] Ils ont reçu un rappel à l'ordre de la direction
+- [x] Ils sont devenus des « Data AI Builders » encadrés
+- [ ] Ils ont rejoint une équipe de développeurs internes
 
 > Plutôt que de combattre le **shadow AI**, la Région a fait de ces early adopters des builders qui prototypent des MVP
 > en quelques jours. Elle ne bloque pas non plus les chats externes par défaut, pour ne pas freiner l'innovation.
@@ -210,10 +210,10 @@ tags: [service-public, modeles]
 
 ## Quand les développeurs de RATP Smart Systems ont noté à l'aveugle des revues de code faites par différents modèles, qui a gagné ?
 
-- [ ] Le dernier Opus, le plus avancé
 - [x] Un modèle trois fois moins cher que le dernier Opus
-- [ ] Un modèle open-weight hébergé en interne
-- [ ] Les revues humaines, loin devant tous les modèles
+- [ ] Le dernier Opus, le modèle le plus avancé du test
+- [ ] Un modèle open-weight hébergé dans leur propre cloud
+- [ ] Les relectures humaines, loin devant les modèles
 
 > Le gagnant coûtait **trois fois moins cher** que le dernier Opus. Constat partagé : les modèles les plus avancés
 > créent parfois plus de problèmes qu'ils n'en résolvent. Aujourd'hui, chaque token consommé doit prouver son utilité.
@@ -227,10 +227,10 @@ tags: [medias, ia]
 
 ## Selon la table ronde sur les médias, quelle part des Français s'informe d'abord sur les réseaux sociaux ?
 
-- [ ] Un dixième
-- [x] Un cinquième
-- [ ] La moitié
-- [ ] Les trois quarts
+- [ ] Un sur dix
+- [x] Un sur cinq
+- [ ] Un sur deux
+- [ ] Trois sur quatre
 
 > **Un Français sur cinq**. Les algorithmes d'engagement favorisant les contenus polémiques, certains médias ont même
 > changé leur ligne éditoriale (Facebook Files). Les synthèses IA comme AI Overview font en plus chuter les clics.
@@ -244,10 +244,10 @@ tags: [medias, chartes]
 
 ## Lesquelles sont des lignes rouges des rédactions pour l'IA ? (sélectionnez 3)
 
-- [x] Ne pas faire écrire le cœur de l'article par l'IA
-- [x] Pas de « vraies fausses » images ou vidéos, même pour illustrer
-- [ ] Ne jamais utiliser l'IA pour proposer des titres SEO
-- [x] Un journaliste ne prête pas sa voix à un contenu généré
+- [x] Pas d'IA pour écrire le cœur de l'article
+- [x] Pas de vraies fausses images, même pour illustrer
+- [ ] Pas d'IA pour proposer des titres SEO ni des chapeaux
+- [x] Pas de voix de journaliste sur du contenu généré
 
 > Le Parisien utilise l'IA pour les **titres SEO** et les chapeaux, ou pour rattacher photos et vidéos à l'article, mais
 > le cœur de l'article reste écrit par la rédaction. Règle commune : ne jamais présenter du synthétique comme réel.
@@ -261,10 +261,10 @@ tags: [memoire, ia]
 
 ## Dans le talk sur la continuité du travail avec l'IA, quelle distinction est au cœur du propos ?
 
-- [ ] Le prompt et le contexte
-- [x] Les traces du travail (conversations) et l'état du travail (décisions valables aujourd'hui)
-- [ ] Le modèle local et le modèle cloud
-- [ ] Le code et la documentation
+- [ ] Le prompt envoyé et le contexte fourni au modèle
+- [ ] Le modèle exécuté en local et le modèle cloud
+- [ ] Le code produit et sa documentation technique
+- [x] Les traces du travail et l'état du travail
 
 > Les conversations éparpillées entre ChatGPT, Claude et Gemini ne disent pas « j'en suis où, et pourquoi ? ». L'**état
 > de reprise** est une mémoire vivante : ce qui est décidé, pourquoi, ce qui a changé et ce qui reste ouvert. D'où un
@@ -279,10 +279,10 @@ tags: [memoire, llm]
 
 ## Que désigne l'effet « Lost in the Middle » cité pendant ce talk ?
 
-- [ ] Un agent qui abandonne une tâche à mi-parcours
-- [x] Une information placée au milieu d'un long contexte est moins bien retrouvée par le LLM
-- [ ] Un développeur qui perd le fil entre deux outils d'IA
-- [ ] Un modèle qui oublie la moitié de son entraînement
+- [ ] Un agent qui abandonne sa tâche à mi-parcours
+- [x] Le LLM retrouve mal une info noyée dans le contexte
+- [ ] Un développeur qui perd le fil entre ses outils d'IA
+- [ ] Un modèle qui oublie une partie de son entraînement initial
 
 > Les LLM retrouvent moins bien (environ **22 %** de perte citée) ce qui se trouve au milieu d'un long contexte. C'est
 > une des raisons pour lesquelles un fichier de décisions trop verbeux finit par mal se lire.
@@ -297,9 +297,9 @@ tags: [securite, agents]
 ## Quel protocole a été présenté pour faire valider par un humain une opération sensible déclenchée par un agent ?
 
 - [ ] SAML
-- [ ] OAuth Implicit Flow
-- [x] CIBA (Client Initiated Backchannel Authorization)
 - [ ] LDAP
+- [x] CIBA
+- [ ] OAuth Implicit
 
 > **CIBA** envoie la demande de validation sur un autre canal (notification mobile, OTP, authenticator) et découple
 > l'action de l'agent de la décision humaine, ce qui permet d'établir la responsabilité. Un peu comme un 3DS déclenché
@@ -314,10 +314,10 @@ tags: [securite, agents]
 
 ## Quelle règle simple a été proposée pour décider si un humain doit rester dans la boucle d'un agent ?
 
-- [ ] Toujours un humain, quelle que soit l'action
-- [ ] Jamais d'humain, l'autonomie est la seule cible
-- [x] Si l'action est réversible, pas besoin d'humain dans la boucle
-- [ ] Un humain seulement le vendredi et avant une mise en production
+- [x] Action réversible : aucun humain dans la boucle
+- [ ] Toujours un humain, quelle que soit l'action menée
+- [ ] Jamais d'humain, l'autonomie totale est la cible
+- [ ] Un humain seulement pour chaque mise en production
 
 > **Réversible, pas d'humain ; irréversible, validation humaine.** Côté responsabilité, « ce n'est pas moi, c'est
 > Claude » n'est pas acceptable : l'ingénieur reste responsable de ses changements, et l'accountable final est celui
@@ -332,10 +332,10 @@ tags: [build-vs-buy, agents]
 
 ## Dans le talk « construire ou acheter », combien d'outils internes Brad laisse-t-il en partant, après avoir tout reconstruit avec l'IA ?
 
-- [ ] 7, avec un seul système de login
-- [x] 47, avec 47 systèmes de login
-- [ ] 470, sans aucun login
-- [ ] Aucun, tout a été remplacé par un seul agent
+- [ ] 7 outils et 7 logins
+- [ ] 12 outils et un seul login
+- [x] 47 outils et 47 logins
+- [ ] Aucun, un seul agent fait tout
 
 > **47 outils, 47 logins**, dont un auquel personne ne peut se connecter. Morale : le code est devenu bon marché, mais
 > pas le logiciel (tout ce qui entoure le code). La réponse se trouve entre « tout construire » et « tout acheter » :
@@ -350,9 +350,9 @@ tags: [souverainete]
 
 ## Dans la table ronde sur la souveraineté, à quoi la dépendance technologique est-elle comparée ?
 
+- [ ] À une assurance habitation
 - [x] À la dette technique
-- [ ] À une assurance
-- [ ] À un abonnement de salle de sport
+- [ ] À un abonnement mensuel
 - [ ] À une fuite de données
 
 > Comme la **dette technique**, on vit longtemps avec, jusqu'à ce que la facture de renouvellement révèle le coût de ne
