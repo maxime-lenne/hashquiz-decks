@@ -53,9 +53,9 @@ tags: [keynote, risque]
 
 ## Coincés dans la glace en kayak au Groenland, quel piège l'explorateur et son coéquipier ont-ils identifié ?
 
-- [ ] Un matériel trop lourd pour naviguer dans les fjords
-- [ ] Une carte périmée qui ignorait la glace des fjords
-- [x] Le danger progressif : tout va bien, on baisse la garde
+- [ ] Un matériel trop lourd pour naviguer entre les blocs de glace
+- [ ] Une carte périmée qui ignorait la glace qui couvrait les fjords
+- [x] Le danger progressif, quand tout va bien et qu'on baisse la garde
 - [ ] Un désaccord entre coéquipiers sur l'itinéraire à suivre
 
 > Tout allait bien, alors ils se sont engagés dans les fjords sans vigilance, jusqu'à se retrouver bloqués à 100 m de
@@ -244,9 +244,9 @@ tags: [medias, chartes]
 
 ## Lesquelles sont des lignes rouges des rédactions pour l'IA ? (sélectionnez 3)
 
-- [x] Pas d'IA pour écrire le cœur de l'article
+- [x] Pas d'IA pour écrire le cœur même de l'article publié
 - [x] Pas de vraies fausses images, même pour illustrer
-- [ ] Pas d'IA pour proposer des titres SEO ni des chapeaux
+- [ ] Pas d'IA pour proposer des titres SEO ou des chapeaux
 - [x] Pas de voix de journaliste sur du contenu généré
 
 > Le Parisien utilise l'IA pour les **titres SEO** et les chapeaux, ou pour rattacher photos et vidéos à l'article, mais
@@ -314,9 +314,9 @@ tags: [securite, agents]
 
 ## Quelle règle simple a été proposée pour décider si un humain doit rester dans la boucle d'un agent ?
 
-- [x] Action réversible : aucun humain dans la boucle
-- [ ] Toujours un humain, quelle que soit l'action menée
-- [ ] Jamais d'humain, l'autonomie totale est la cible
+- [x] Un humain seulement si l'action est irréversible
+- [ ] Un humain toujours, quelle que soit l'action menée
+- [ ] Un humain jamais, l'autonomie totale est la cible
 - [ ] Un humain seulement pour chaque mise en production
 
 > **Réversible, pas d'humain ; irréversible, validation humaine.** Côté responsabilité, « ce n'est pas moi, c'est
