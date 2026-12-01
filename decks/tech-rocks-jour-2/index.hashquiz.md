@@ -84,18 +84,19 @@ tags: [ethique, agents]
 type: single
 timer: 20
 difficulty: easy
-tags: [blablacar, ia]
+tags: [blablacar, emploi]
 ---
 
-## De quoi parle le roman-feuilleton présenté par le cofondateur de BlaBlaCar ?
+## Face à l'IA, quel nouveau réflexe le cofondateur de BlaBlaCar conseille-t-il aux développeurs ?
 
-- [x] Une IA qui devient présidente de la République
-- [ ] Un robot qui conduit des covoiturages en France
-- [ ] Un développeur remplacé par son propre agent
-- [ ] Une start-up française rachetée par une IA
+- [x] Devenir architecte et déléguer l'exécution à la machine
+- [ ] Revenir au code écrit à la main pour garder la maîtrise
+- [ ] Se spécialiser dans un seul langage pour rester expert
+- [ ] Apprendre à entraîner soi-même ses propres modèles
 
-> La fiction permet d'aborder sans polarisation ce que le débat public n'aborde plus, comme Orwell avec Big Brother.
-> Une IA présidente, tout le monde peut lui parler, et elle peut extraire une sorte de volonté générale.
+> Rester au niveau **architecte** ou **produit** et confier l'exécution à l'IA : c'est un gain de productivité qu'on ne
+> peut pas ignorer. Nous vivons une destruction créatrice accélérée : les transformations passées prenaient 50 à 80 ans,
+> celle-ci va bien plus vite, et les roadmaps raccourcies font monter les exigences.
 
 ---
 type: single
@@ -255,18 +256,19 @@ tags: [data, physique]
 type: single
 timer: 20
 difficulty: hard
-tags: [data, valeur]
+tags: [data, autonomie]
 ---
 
-## Quel actif d'United Airlines a été valorisé 21 Md$ en collatéral, soit plus que ses avions ?
+## Quelle solution le talk sur la physique de la donnée propose-t-il pour retrouver son autonomie ?
 
-- [ ] Ses créneaux d'atterrissage
-- [ ] Sa marque et son logo
-- [ ] Ses brevets techniques
-- [x] Son programme de fidélité
+- [ ] Tout rapatrier dans un datacenter interne unique
+- [ ] Chiffrer toutes les données chez son fournisseur
+- [ ] Signer un contrat cloud plus long et moins cher
+- [x] Garder une copie synchronisée à un second endroit
 
-> Le **programme de fidélité**, donc de la donnée. Les actifs intangibles sont passés de 17 % à environ 90 % de la
-> valeur des 500 plus grandes entreprises américaines.
+> Le **problème à deux corps** : stocker ses données à au moins deux endroits synchronisés déplace le centre de
+> gravité. On retrouve de l'optionalité, un pouvoir de négociation (négocier sans option de sortie, c'est négocier
+> sans levier) et la liberté de choisir ses outils et ses IA.
 
 ---
 type: single
