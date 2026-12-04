@@ -198,7 +198,8 @@ each push redeploys the site.
 
 - **Solo mode**: a deck with `solo: true` can also be played alone, with a leaderboard, like
   [`genai-introduction`](decks/genai-introduction/index.hashquiz.md). The player home lists it
-  under the join form, and its host card shows **Jouer en solo**. Locally,
+  under the join form, and its host card shows **Jouer en solo**. Each solo deck has its own link,
+  `/solo/<slug>` (e.g. `/solo/tech-rocks-jour-1` for `decks/tech-rocks-jour-1/index.hashquiz.md`). Locally,
   `bun run dev decks` (the folder, not a single file) serves it with no setup and keeps the runs in `.hashquiz/solo.db`. Online, it needs the
   HashQuiz schema in Supabase, which one command deploys once the site is live (it needs the
   [Supabase CLI](https://supabase.com/docs/guides/cli), and `SUPABASE_ACCESS_TOKEN` and
