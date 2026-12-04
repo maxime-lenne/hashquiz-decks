@@ -216,7 +216,10 @@ each push redeploys the site.
   `og.png` (the image shown when a link is shared) the same way. Three optional variables complete it:
   `HASHQUIZ_SITE_URL` (your public URL, for the canonical link and the share image),
   `HASHQUIZ_LANG` (the language of your decks, e.g. `fr`) and `HASHQUIZ_INDEXABLE=true` (let search engines
-  index the player page, which they skip by default). The host page is never indexed.
+  index the player page and the host quiz list, which they skip by default). From `hashquiz@1.0.0-beta.13`, the
+  host list `/host/` and its tag pages `/host/tag/<tag>` (e.g. `/host/tag/conference`) carry the quiz titles and
+  descriptions in plain HTML, and `HASHQUIZ_INDEXABLE=true` opens them to search engines too (`robots.txt` and
+  `sitemap.xml` follow). Game screens are never indexed, and no page shows a question.
 
 - **Public quiz pages**: `HASHQUIZ_CATALOG=true` (from `hashquiz@1.0.0-beta.7`) also publishes plain HTML pages
   that search engines and AI assistants read without JavaScript: `/quiz/` lists the decks, `/quiz/<slug>/` shows
