@@ -62,8 +62,8 @@ bun install
 
 ## Step 2. Write a deck
 
-A deck is one Markdown file with the `.hashquiz.md` extension, `decks/<slug>/index.hashquiz.md`. It starts with a frontmatter that
-describes the quiz:
+A deck is one Markdown file with the `.hashquiz.md` extension, `decks/<slug>/index.hashquiz.md`.
+It starts with a frontmatter that describes the quiz:
 
 ```markdown
 ---
@@ -200,7 +200,8 @@ each push redeploys the site.
   [`genai-introduction`](decks/genai-introduction/index.hashquiz.md). The player home lists it
   under the join form, and its host card shows **Jouer en solo**. Each solo deck has its own link,
   `/solo/<slug>` (e.g. `/solo/tech-rocks-jour-1` for `decks/tech-rocks-jour-1/index.hashquiz.md`). Locally,
-  `bun run dev decks` (the folder, not a single file) serves it with no setup and keeps the runs in `.hashquiz/solo.db`. Online, it needs the
+  `bun run dev decks` (the folder, not a single file) serves it with no setup and keeps the runs in
+  `.hashquiz/solo.db`. Online, it needs the
   HashQuiz schema in Supabase, which one command deploys once the site is live (it needs the
   [Supabase CLI](https://supabase.com/docs/guides/cli), and `SUPABASE_ACCESS_TOKEN` and
   `SUPABASE_DB_PASSWORD` in the environment):

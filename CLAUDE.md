@@ -9,7 +9,12 @@ bun install                                            # install the hashquiz CL
 bun run check                                          # validate every deck
 bun run dev decks/genai-introduction/index.hashquiz.md # local game
 bun run build                                          # static site in dist/ (Vercel)
+bun run lint                                           # lint markdown, yaml and the last commit
+bun run commit                                         # interactive gitmoji commit
 ```
 
+Full conventions and tooling (release, GitHub settings, branches): [`docs/AGENTS.md`](docs/AGENTS.md).
+
 - Decks only: the quiz engine is the `hashquiz` npm package (source: WhiteWoodTech/hashquiz). Never copy its code here.
-- One folder per deck, `decks/<slug>/index.hashquiz.md`. Every question has exactly 4 choices. `.quizv.md` files are not read.
+- One folder per deck, `decks/<slug>/index.hashquiz.md`. Every question has exactly 4 choices.
+  `.quizv.md` files are not read.
