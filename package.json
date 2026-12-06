@@ -1,7 +1,7 @@
 {
   "name": "hashquiz-decks",
   "version": "0.0.0",
-  "description": "Demo of a HashQuiz decks repository: a Markdown quiz played live, deployed on Vercel with Supabase Realtime",
+  "description": "Maxime Lenne's personal HashQuiz quiz decks, played live and solo, deployed on Vercel with Supabase Realtime",
   "keywords": [
     "hashquiz",
     "quiz",

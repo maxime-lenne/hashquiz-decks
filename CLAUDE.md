@@ -1,13 +1,13 @@
 # CLAUDE.md
 
-This repository is a public demo of a HashQuiz decks repository, and the home of the example decks
-(the engine repository only keeps a test fixture). Keep it small and didactic: the README is a
-step-by-step tutorial, so update it with any change.
+This repository holds Maxime Lenne's personal HashQuiz decks. The public demo and its step-by-step
+tutorial live in WhiteWoodTech/hashquiz-demo, not here. Keep the README deck table in sync with `decks/`
+and `public/llms.txt`.
 
 ```bash
 bun install                                            # install the hashquiz CLI
 bun run check                                          # validate every deck
-bun run dev decks/genai-introduction/index.hashquiz.md # local game
+bun run dev decks                                      # local game (all decks, solo included)
 bun run build                                          # static site in dist/ (Vercel)
 bun run lint                                           # lint markdown, yaml and the last commit
 bun run commit                                         # interactive gitmoji commit

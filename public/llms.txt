@@ -1,16 +1,17 @@
-# HashQuiz demo decks
+# Les quiz HashQuiz de Maxime Lenne
 
-> Démo de HashQuiz, une alternative auto-hébergeable à Kahoot : des quiz multijoueurs en temps réel, écrits en
+> Les quiz de Maxime Lenne, joués avec HashQuiz, une alternative auto-hébergeable à Kahoot : des quiz multijoueurs en temps réel, écrits en
 > Markdown (fichiers `.hashquiz.md`), que les joueurs rejoignent depuis leur téléphone avec un code, sans compte.
 
 - Moteur : https://github.com/WhiteWoodTech/hashquiz (licence fair-code HashQuiz Sustainable Use License,
   format `.hashquiz.md` sous licence MIT, paquet npm `hashquiz`)
-- Ce dépôt, avec le tutoriel pas à pas : https://github.com/maxime-lenne/hashquiz-decks
+- Ce dépôt : https://github.com/maxime-lenne/hashquiz-decks
+- Démo et tutoriel pas à pas pour créer ses propres quiz : https://github.com/WhiteWoodTech/hashquiz-demo
 - Les joueurs rejoignent une partie sur `/`, l'animateur la lance sur `/host`
 
 ## Écrire un quiz
 
-- [Format des decks et tutoriel](https://github.com/maxime-lenne/hashquiz-decks#step-2-write-a-deck): frontmatter YAML, une question par bloc, exactement 4 choix, explication en citation
+- [Format des decks et tutoriel](https://github.com/WhiteWoodTech/hashquiz-demo#step-2-write-a-deck): frontmatter YAML, une question par bloc, exactement 4 choix, explication en citation
 
 ## Quiz disponibles
 
@@ -19,9 +20,7 @@ questions et les réponses ne sont jamais publiées.
 
 - [Tous les quiz](/quiz/)
 - [genai-introduction](/quiz/genai-introduction/): bases de l'IA générative, jouable en solo
-- [tech-fundamentals](/quiz/tech-fundamentals/): fondamentaux de la tech, du terminal au cloud
+- [tech-fundamentals](/quiz/tech-fundamentals/): fondamentaux de la tech, du terminal au cloud, jouable en solo
 - [ai-dev](/quiz/ai-dev/): développement avec l'IA
-- [web-annees-2000](/quiz/web-annees-2000/), [retrogaming](/quiz/retrogaming/), [culture-geek](/quiz/culture-geek/),
-  [histoire-tech](/quiz/histoire-tech/), [open-space-tech](/quiz/open-space-tech/) : quiz grand public pour un afterwork
 - [tech-rocks-jour-1](/quiz/tech-rocks-jour-1/): première journée du Tech Rocks Summit 2026, jouable en solo
 - [tech-rocks-jour-2](/quiz/tech-rocks-jour-2/): deuxième journée du Tech Rocks Summit 2026, jouable en solo
