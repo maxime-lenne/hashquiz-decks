@@ -44,10 +44,6 @@ bun install            # hashquiz CLI and dev tooling (husky hooks)
 bun run check          # validate every deck
 bun run dev decks      # local game, no account: host on :3031/host/, players on :3032, solo runs too
 bun run build          # static site in dist/
-bun run lint           # markdown, yaml and the last commit message
-bun run commit         # interactive gitmoji commit
-bun run setup:github   # apply .github/settings.yml to GitHub
-bun run clean:branches # delete local branches whose PR was merged
 ```
 
 ## Deployment
@@ -64,12 +60,14 @@ HASHQUIZ_SITE_URL=https://<domain> bunx hashquiz supabase deploy --project <proj
 
 The site has two entry points: `/host` for the presenter, `/` for the players (room code or QR code).
 
-## Workflow
+## Repository Tooling
 
-- Branches start from `develop` (linear history), pull requests target `develop`.
-- Commits follow [Gitmoji](https://gitmoji.dev) or Conventional Commits, checked by commitlint.
-- CI: `ci.yml` checks and builds the decks, `lint.yml` lints markdown, yaml and commits.
-- Releases run with semantic-release (`release.yml`), see [`docs/TECHNICAL_GUIDE.md`](docs/TECHNICAL_GUIDE.md).
+Built from [`github-repository-template`](https://github.com/WhiteWoodTech/github-repository-template): gitmoji
+commits checked by commitlint (`bun run commit`), markdownlint and yamllint (`bun run lint`), Husky hooks,
+semantic-release, GitHub settings as code (`bun run setup:github`) and Renovate. CI (`ci.yml`) also checks and
+builds the decks. Details: [`docs/TECHNICAL_GUIDE.md`](docs/TECHNICAL_GUIDE.md#git-hooks) (hooks, release,
+scripts, linting rules) and [`docs/CONVENTIONS.md`](docs/CONVENTIONS.md#git-conventions) (branches from `develop`,
+commits).
 
 ## License
 
