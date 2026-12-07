@@ -42,7 +42,7 @@
     "sync:develop": "bun scripts/sync-develop.js"
   },
   "devDependencies": {
-    "hashquiz": "^1.0.0-beta.15",
+    "hashquiz": "^1.0.0-beta.16",
     "@commitlint/cli": "^21.2.2",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/commit-analyzer": "^13.0.1",
