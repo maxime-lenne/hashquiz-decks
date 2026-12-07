@@ -52,7 +52,7 @@ Vercel builds the site on every push with [`vercel.json`](vercel.json) (`bun run
 Online games go through Supabase Realtime: copy [`.env.example`](.env.example) for the variable list
 and set the same variables in the Vercel project (`HASHQUIZ_TRANSPORT`, `HASHQUIZ_SUPABASE_URL`,
 `HASHQUIZ_SUPABASE_ANON_KEY`, plus the optional SEO ones; `HASHQUIZ_INDEXABLE=true` makes the quiz and tag
-pages indexable). Solo mode online also
+pages indexable, `HASHQUIZ_HOST_INDEXABLE=true` the `/host` pages). Solo mode online also
 needs the HashQuiz schema in Supabase:
 
 ```bash
