@@ -18,6 +18,7 @@ Looking for a step-by-step tutorial to start your own decks repository? Fork the
 | [`ai-dev`](decks/ai-dev/index.hashquiz.md) | 24 (12 per game) | No | AI development: LLMs, prompt and context engineering, agents, agentic coding, RAG. Mostly hard questions, first answer is final |
 | [`tech-rocks-jour-1`](decks/tech-rocks-jour-1/index.hashquiz.md) | 20 | Yes | Recap of day 1 of the Tech Rocks Summit 2026 |
 | [`tech-rocks-jour-2`](decks/tech-rocks-jour-2/index.hashquiz.md) | 20 | Yes | Recap of day 2 of the Tech Rocks Summit 2026 |
+| [`delivery-manager`](decks/delivery-manager/index.hashquiz.md) | 31 (15 per game) | Yes | Delivery manager level test: agile delivery, estimation and forecasting, risks, dependencies, flow and DORA metrics, stakeholders, releases, incidents, scaling frameworks |
 
 All decks are in French. One folder per deck, `decks/<slug>/index.hashquiz.md`, and every question has
 exactly 4 choices. The format is described in the
